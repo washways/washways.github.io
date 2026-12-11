@@ -961,8 +961,8 @@
   source_public: true
   repo_updated: '2026-09-07'
   retired: true
-  replacement_name: WaterPointPlanner
-  replacement_url: https://apps.washways.org/waterpointplanner/
+  replacement_name: GlobalWaterPointPlanner
+  replacement_url: https://apps.washways.org/globalwaterpointplanner/
   retired_note: ''
 - repo_name: washways/washlink
   app_name: WASHlink
@@ -1042,8 +1042,8 @@
   source_public: false
   repo_updated: '2026-09-29'
   retired: true
-  replacement_name: WaterPointPlanner
-  replacement_url: https://apps.washways.org/waterpointplanner/
+  replacement_name: GlobalWaterPointPlanner
+  replacement_url: https://apps.washways.org/globalwaterpointplanner/
   retired_note: ''
 - repo_name: washways/WaterPopFiji
   app_name: WaterPopFiji
@@ -1108,9 +1108,9 @@
   source_public: false
   repo_updated: '2026-09-29'
   retired: true
-  replacement_name: WaterPointPlanner
-  replacement_url: https://apps.washways.org/waterpointplanner/
-  retired_note: Scheme design and coverage-gap screening are now part of WaterPointPlanner.
+  replacement_name: GlobalWaterPointPlanner
+  replacement_url: https://apps.washways.org/globalwaterpointplanner/
+  retired_note: Scheme design and coverage-gap screening are now part of GlobalWaterPointPlanner.
 - repo_name: washways/WaterPointPlanner
   app_name: WaterPointPlanner
   about: >-
@@ -1153,7 +1153,10 @@
   last_updated: '2026-11-11'
   source_public: false
   repo_updated: '2026-11-11'
-  featured: true
+  retired: true
+  replacement_name: GlobalWaterPointPlanner
+  replacement_url: https://apps.washways.org/globalwaterpointplanner/
+  retired_note: Replaced by GlobalWaterPointPlanner, which covers any country.
 - repo_name: washways/WASHCost2
   app_name: WASHCost Malawi
   list_group: economic
