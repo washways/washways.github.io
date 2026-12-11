@@ -1,0 +1,26 @@
+# The choices shown in "What do you want to do?" and "I work in..." on the homepage.
+# Edit the wording here; the ids are used by _data/finder.yml.
+goals:
+  - id: people
+    label: Find out how many people live somewhere, and how far they are from services
+  - id: plan
+    label: Plan and cost a water or sanitation project
+  - id: water
+    label: Find out where water is underground
+  - id: case
+    label: Make the case for funding
+  - id: money
+    label: Follow budgets and aid money
+  - id: monitor
+    label: Watch for climate risks and failing pumps
+audiences:
+  - id: gov
+    label: Government or district office
+  - id: ngo
+    label: NGO or funder
+  - id: health
+    label: Health or school services
+  - id: eng
+    label: Water utility or engineering
+  - id: research
+    label: Research or university

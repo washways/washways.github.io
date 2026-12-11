@@ -1,0 +1,198 @@
+# Plain-language helpers for the homepage (added 2026-12-11 after reader feedback).
+# One entry per tool, keyed by the repo name (the part after "washways/").
+#   goals:     what the visitor wants to do (ids from the `goals` list in _data/finder_lists.yml)
+#   audiences: who it suits (ids from the `audiences` list in _data/finder_lists.yml)
+#   questions: plain-language questions the tool helps answer (shown on the card)
+#   video:     optional link to a short walkthrough (shown as "Watch a 2-minute demo")
+# A tool missing here still shows on the page; it just has no goal, audience or questions.
+
+ChildWASHHealthImpacts:
+  goals: [case]
+  audiences: [gov, ngo, research]
+  questions:
+    - At what age do children die from diarrhoea and other WASH-related diseases?
+    - Which causes matter most in my country?
+    - How big is the health problem we would be fixing?
+
+CO2SavingsCalculator:
+  goals: [case]
+  audiences: [ngo, research]
+  questions:
+    - How much carbon would a water or energy project save?
+    - Could our project earn carbon credits?
+
+globalMARScreener:
+  goals: [water]
+  audiences: [eng, research]
+  questions:
+    - Where could we put rainwater back into the ground to refill aquifers?
+    - Which areas have the right rock and terrain for it?
+
+GlobalSoilSalinityScreener:
+  goals: [water]
+  audiences: [eng, research]
+  questions:
+    - Where is groundwater likely to be too salty to drink?
+    - Where should we test first when there is little data?
+
+GroundwaterDiscoveryPortal:
+  goals: [water]
+  audiences: [eng, research, ngo]
+  questions:
+    - How likely is it that I will find water if I drill here?
+    - Which parts of my area look most promising?
+
+GroundwaterIntelligence:
+  goals: [water]
+  audiences: [gov, eng, ngo]
+  questions:
+    - Where is groundwater plentiful, and where is it salty or running low?
+    - Where should we monitor to learn the most for the least cost?
+    - How does my district compare with its neighbours?
+
+HAIcostModel:
+  goals: [case]
+  audiences: [health, gov, research]
+  questions:
+    - How many hospital infections come from poor water, sanitation and hygiene?
+    - What do they cost, and how much would fixing them save?
+
+HydroSense-Waterpoint-Observatory:
+  goals: [monitor, water]
+  audiences: [eng, research]
+  questions:
+    - Is this borehole pump being used and working?
+    - How deep is the water right now?
+    - Can very cheap sensors do this job?
+
+MalawiCDF4Chidren:
+  goals: [money]
+  audiences: [gov, ngo]
+  questions:
+    - How much constituency money goes to children's services in my area?
+    - Where are children most exposed to hazards?
+
+MalawiHealthNutWASH-Budget2026-2027andDHS2024:
+  goals: [money]
+  audiences: [gov, ngo, research]
+  questions:
+    - Does the 2026/27 budget go where the need is greatest?
+    - How do water, nutrition and health results compare across Malawi?
+
+OECD-Expenditure-Explorer:
+  goals: [money]
+  audiences: [ngo, research]
+  questions:
+    - Who gives aid to the poorest countries, and for what?
+    - Is aid for water and sanitation matching the need?
+
+PopulationEstimator:
+  goals: [people]
+  audiences: [gov, ngo, health]
+  questions:
+    - How many people live within reach of this water point?
+    - How many people and buildings are there in this part of Malawi?
+
+GlobalPopulationEstimator:
+  goals: [people]
+  audiences: [gov, ngo, health, eng]
+  questions:
+    - How many people live in this area, anywhere in the world?
+    - How fast is it growing, and how many will live here in future?
+
+friction-distance-atlas:
+  goals: [people]
+  audiences: [gov, health, ngo]
+  questions:
+    - How many people can walk to a school or clinic in 30 minutes?
+    - Where are the gaps in coverage?
+
+rural-sanitation-value-gap:
+  goals: [case, money]
+  audiences: [ngo, gov, research]
+  questions:
+    - How much is spent on rural sanitation, and how much is needed?
+    - How many child lives are at stake in the gap?
+
+sanitation-equity-performance:
+  goals: [case]
+  audiences: [research, gov]
+  questions:
+    - Do poorer households pay more for worse sanitation?
+    - How do cost and fairness trade off?
+
+sanitation-fund-model:
+  goals: [plan, money]
+  audiences: [ngo, research]
+  questions:
+    - Could a loan fund for toilets pay itself back?
+    - How many toilets would it build, and at what cost each?
+
+sanitation-model:
+  goals: [case]
+  audiences: [gov, ngo]
+  questions:
+    - What does poor sanitation cost a country every year?
+    - What is the case for investing in toilets?
+
+SiteMonitorServer:
+  goals: [monitor]
+  audiences: [gov, eng, ngo]
+  questions:
+    - Which solar and hand pumps are working right now?
+    - How has each pump performed over time?
+
+washlink:
+  goals: [monitor]
+  audiences: [gov, ngo]
+  questions:
+    - Can I see all my WASH information from different systems in one place?
+
+WASHCost2:
+  goals: [plan, money]
+  audiences: [gov, ngo]
+  questions:
+    - What would it cost to reach the water and sanitation targets in my district?
+    - What does it cost to keep services running afterwards?
+
+WaterServicesByResults:
+  goals: [plan, money]
+  audiences: [gov, eng, ngo]
+  questions:
+    - How do we pay for rural water repairs that actually get done?
+    - What would a trained local mechanic service cost?
+
+PipedWaterLifecycleCostsMalawi:
+  goals: [plan]
+  audiences: [gov, eng, ngo]
+  questions:
+    - What does it cost each year to keep a piped water system working?
+    - Is gravity, solar or grid power cheaper to run?
+
+WaterTariffExplorer:
+  goals: [plan]
+  audiences: [eng, gov, ngo]
+  questions:
+    - What could a village afford to pay for water?
+    - Would that cover the running costs?
+
+InstitutionalCostingTool:
+  goals: [plan]
+  audiences: [health, gov, ngo]
+  questions:
+    - What would it cost to fix water and toilets in schools and clinics?
+    - Which sites should we do first?
+
+mwi-wash-nrt:
+  goals: [monitor]
+  audiences: [gov, ngo]
+  questions:
+    - Is a flood, drought or heatwave coming to my area of Malawi?
+    - What happened this week? (downloadable report)
+
+GlobalClimateMonitor:
+  goals: [monitor]
+  audiences: [gov, ngo, research]
+  questions:
+    - Which districts face floods, drought or heat right now?
+    - Can I get an early warning for any country?

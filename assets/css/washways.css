@@ -148,3 +148,31 @@ footer.site button:hover { color: var(--accent); }
   .hero .wrap { padding-top: 28px; padding-bottom: 24px; }
   .form { grid-template-columns: 1fr; }
 }
+
+/* plain-language finder (2026-12-11) */
+.hero p.lead { font-size: 1.12rem; color: var(--text); max-width: 760px; }
+.finder { margin-top: 20px; max-width: 980px; }
+.finder h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.goals { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+.goal { text-align: left; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 12px; padding: 12px 14px; font: inherit; font-size: 0.95rem; font-weight: 600; line-height: 1.35; cursor: pointer; box-shadow: var(--shadow); }
+.goal .n { display: inline-block; margin-left: 4px; font-weight: 500; font-size: 0.78rem; color: var(--muted); }
+.goal:hover { border-color: var(--accent); }
+.goal.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.goal.is-on .n { color: rgba(255,255,255,.85); }
+.goal:focus-visible, .aud select:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.aud { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+.aud select { padding: 9px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-weight: 400; }
+.finder-status { margin: 0 0 12px; padding: 10px 14px; background: var(--chip-bg); color: var(--chip-ink); border-radius: 10px; font-size: 0.92rem; }
+.finder-status button { margin-left: 8px; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; }
+.more-filters { margin: 0 0 14px; }
+.more-filters summary { cursor: pointer; color: var(--text-2); font-size: 0.88rem; padding: 4px 0 10px; }
+.more-filters .topics { padding-bottom: 6px; }
+.qs { margin: 2px 0 0; }
+.qs-title { margin: 0 0 3px; font-size: 0.74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.qs ul { margin: 0; padding-left: 18px; color: var(--text); font-size: 0.88rem; line-height: 1.45; }
+.qs li { margin: 2px 0; }
+.more { margin: 0; }
+.more summary { cursor: pointer; color: var(--text-2); font-size: 0.8rem; }
+.more .about-tool { margin-top: 6px; }
+.demo { margin: 0; font-size: 0.85rem; }
+.demo a { color: var(--accent); font-weight: 600; }

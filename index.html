@@ -22,7 +22,23 @@ description: "Free, non-commercial and experimental online calculators, maps and
 <section class="hero">
   <div class="wrap">
     <h1>Free tools for <em>water, sanitation &amp; hygiene</em></h1>
-    <p>Calculators, maps and dashboards for planning, costing and monitoring WASH services. Open them in your browser and start working.</p>
+    <p class="lead">We use open data, satellite images and maps to help you answer practical questions about water, toilets and handwashing: where people live, what services cost, where the risks are, and where money is best spent.</p>
+    <section class="finder" id="finder" aria-labelledby="finder-h">
+      <h2 id="finder-h">What do you want to do?</h2>
+      <div class="goals" id="goals" role="group" aria-labelledby="finder-h">
+        {%- for g in site.data.finder_lists.goals %}
+        <button class="goal" type="button" data-goal="{{ g.id }}" aria-pressed="false">{{ g.label | escape }} <span class="n"></span></button>
+        {%- endfor %}
+      </div>
+      <label class="aud" for="aud">I work in
+        <select id="aud">
+          <option value="">any area</option>
+          {%- for a in site.data.finder_lists.audiences %}
+          <option value="{{ a.id }}">{{ a.label | escape }}</option>
+          {%- endfor %}
+        </select>
+      </label>
+    </section>
     <p class="ethos-lede">This is a non-commercial, experimental project. The tools are shared openly to invite collaboration and constructive criticism: test them, question the results and <a href="{{ '/feedback.html' | relative_url }}">tell us what to improve</a>, or <a href="{{ '/contact.html' | relative_url }}">get in touch</a> to work on them together.</p>
     <p class="live-note"><span class="live-dot" aria-hidden="true"></span><span><b>Live and changing fast.</b> Many tools are under active development and are updated quickly in response to what users tell us. <a href="{{ '/feedback.html' | relative_url }}">Give feedback and see the change!</a></span></p>
     <div class="facts"><span>{{ active.size }} tools</span><span>Free to use</span><span>Non-commercial</span><span>Experimental</span><span>Live development</span><span>No sign-up needed for most</span></div>
@@ -41,12 +57,16 @@ description: "Free, non-commercial and experimental online calculators, maps and
     <span class="active-filter" id="active-filter">Keyword: <button id="clear-filter" type="button"></button></span>
     <span class="count" id="count" aria-live="polite">{{ active.size }} tools</span>
   </div>
-  <div class="topics" id="topics" role="group" aria-label="Filter by topic">
-    <button class="topic is-on" type="button" data-topic="">All</button>
-    {%- for tp in site.data.topics %}
-    <button class="topic" type="button" data-topic="{{ tp.name | escape }}" data-terms="{{ tp.terms | join: '|' | downcase | escape }}">{{ tp.name | escape }} <span class="n"></span></button>
-    {%- endfor %}
-  </div>
+  <p class="finder-status" id="finder-status" hidden><span id="finder-text"></span> <button type="button" id="finder-clear">Show all tools</button></p>
+  <details class="more-filters">
+    <summary>More ways to filter</summary>
+    <div class="topics" id="topics" role="group" aria-label="Filter by topic">
+      <button class="topic is-on" type="button" data-topic="">All</button>
+      {%- for tp in site.data.topics %}
+      <button class="topic" type="button" data-topic="{{ tp.name | escape }}" data-terms="{{ tp.terms | join: '|' | downcase | escape }}">{{ tp.name | escape }} <span class="n"></span></button>
+      {%- endfor %}
+    </div>
+  </details>
 
   <section class="grid" id="grid">
     {%- assign ordered = featured | concat: others -%}
@@ -147,6 +167,11 @@ description: "Free, non-commercial and experimental online calculators, maps and
   var filterBtn = document.getElementById("clear-filter");
   var search = document.getElementById("search");
   var query = "", topic = "", group = null, searchTimer = null;
+  var goal = "", aud = "";
+  var goalBtns = Array.prototype.slice.call(document.querySelectorAll("#goals .goal"));
+  var audSel = document.getElementById("aud");
+  var statusBox = document.getElementById("finder-status");
+  var statusText = document.getElementById("finder-text");
 
   function track(name, params) { if (window.gtag) window.gtag("event", name, params); }
 
@@ -165,7 +190,9 @@ description: "Free, non-commercial and experimental online calculators, maps and
   function apply() {
     var shown = 0;
     cards.forEach(function (c) {
-      var ok = (!group || group.all || group.members.indexOf(c) !== -1) &&
+      var ok = (!goal || c.getAttribute("data-goals").indexOf("|" + goal + "|") !== -1) &&
+               (!aud || c.getAttribute("data-aud").indexOf("|" + aud + "|") !== -1) &&
+               (!group || group.all || group.members.indexOf(c) !== -1) &&
                (!topic || c.getAttribute("data-kw").indexOf("|" + topic + "|") !== -1) &&
                (!query || c.getAttribute("data-text").indexOf(query) !== -1);
       c.hidden = !ok;
@@ -173,6 +200,22 @@ description: "Free, non-commercial and experimental online calculators, maps and
     });
     empty.hidden = shown > 0;
     count.textContent = shown === cards.length ? cards.length + " tools" : shown + " of " + cards.length + " tools";
+    goalBtns.forEach(function (b) {
+      var on = b.getAttribute("data-goal") === goal;
+      b.classList.toggle("is-on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      var n = b.querySelector(".n");
+      if (n) n.textContent = cards.filter(function (c) {
+        return c.getAttribute("data-goals").indexOf("|" + b.getAttribute("data-goal") + "|") !== -1 &&
+               (!aud || c.getAttribute("data-aud").indexOf("|" + aud + "|") !== -1);
+      }).length;
+    });
+    if (goal || aud) {
+      var gl = goal ? goalBtns.filter(function (b) { return b.getAttribute("data-goal") === goal; })[0].firstChild.textContent.trim() : "";
+      var al = aud ? audSel.options[audSel.selectedIndex].text : "";
+      statusText.textContent = shown + (shown === 1 ? " tool" : " tools") + (gl ? " to help you: " + gl.charAt(0).toLowerCase() + gl.slice(1) : "") + (al ? (gl ? ", " : " ") + "for " + al.toLowerCase() : "");
+    }
+    statusBox.hidden = !(goal || aud);
     filterBox.style.display = topic ? "inline-flex" : "none";
     filterBtn.textContent = topic ? topic + " ×" : "";
     groups.forEach(function (g) {
@@ -213,8 +256,25 @@ description: "Free, non-commercial and experimental online calculators, maps and
     track("filter_keyword", { keyword: topic });
     window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - 140, behavior: "smooth" });
   });
-  function reset() { topic = ""; query = ""; group = null; search.value = ""; apply(); }
+  document.getElementById("goals").addEventListener("click", function (ev) {
+    var b = ev.target.closest(".goal");
+    if (!b) return;
+    goal = goal === b.getAttribute("data-goal") ? "" : b.getAttribute("data-goal");
+    apply();
+    if (goal) {
+      track("filter_goal", { goal: goal });
+      window.scrollTo({ top: document.getElementById("tools").getBoundingClientRect().top + window.scrollY - 70, behavior: "smooth" });
+    }
+  });
+  audSel.addEventListener("change", function () {
+    aud = audSel.value;
+    apply();
+    if (aud) track("filter_audience", { audience: aud });
+  });
+  function reset() { topic = ""; query = ""; group = null; goal = ""; aud = ""; audSel.value = ""; search.value = ""; apply(); }
+  document.getElementById("finder-clear").addEventListener("click", reset);
   filterBtn.addEventListener("click", reset);
   document.getElementById("reset").addEventListener("click", reset);
+  apply();
 })();
 </script>
