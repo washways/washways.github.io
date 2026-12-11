@@ -668,6 +668,51 @@
   last_updated: '2026-11-26'
   source_public: false
   repo_updated: '2026-11-26'
+- repo_name: washways/GlobalWaterPointPlanner
+  app_name: GlobalWaterPointPlanner
+  about: >-
+    For district water officers, NGOs and engineers planning rural water
+    projects in any country with a country pack (Malawi first). Say where, and
+    the tool picks the largest communities, designs and costs a solar piped
+    scheme, and works out who can reach water within 30 and 60 minutes. Test
+    tariffs, compare hand pumps with solar systems, and build costed projects.
+    Every figure follows a written rule. Planning evidence, not a construction
+    approval.
+  app_url: https://apps.washways.org/globalwaterpointplanner/
+  short_description: >-
+    Plan rural water supply in any country with a country pack: choose where to
+    serve, design and cost a scheme, and test tariffs.
+  category: rural water
+  categories:
+    - rural water
+    - scheme design
+    - global
+  image: https://washways.org/assets/images/tools/globalwaterpointplanner-preview.jpg
+  image_size: 1200x630
+  source_url: https://github.com/washways/GlobalWaterPointPlanner
+  docs_url: ''
+  license: ''
+  status: active
+  maintainer: washways
+  analytics_installed: true
+  analytics_via: server
+  seo_configured: true
+  listed_on_tools: false
+  hide: false
+  featured: true
+  seo_description: >-
+    Free rural water supply planning tool for any country with a country pack:
+    find where people lack water, design and cost solar piped schemes, test
+    tariffs and build funding proposals.
+  keywords:
+    - rural water
+    - scheme design
+    - costing
+    - tariffs
+    - global
+  last_updated: '2026-12-11'
+  source_public: false
+  repo_updated: '2026-12-11'
 - repo_name: washways/friction-distance-atlas
   app_name: Friction Distance Atlas
   about: >-
@@ -1156,7 +1201,7 @@
   retired: true
   replacement_name: GlobalWaterPointPlanner
   replacement_url: https://apps.washways.org/globalwaterpointplanner/
-  retired_note: Replaced by GlobalWaterPointPlanner, which covers any country.
+  retired_note: Replaced by GlobalWaterPointPlanner, which works in many countries.
 - repo_name: washways/WASHCost2
   app_name: WASHCost Malawi
   list_group: economic

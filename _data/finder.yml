@@ -162,6 +162,14 @@ WaterServicesByResults:
     - How do we pay for rural water repairs that actually get done?
     - What would a trained local mechanic service cost?
 
+GlobalWaterPointPlanner:
+  goals: [plan, people]
+  audiences: [gov, ngo, eng]
+  questions:
+    - Which villages most need a new water supply?
+    - What would a solar piped scheme cost, and who pays?
+    - What could a village afford to pay each month?
+
 PipedWaterLifecycleCostsMalawi:
   goals: [plan]
   audiences: [gov, eng, ngo]
