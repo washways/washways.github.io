@@ -202,5 +202,6 @@ GlobalClimateMonitor:
   goals: [monitor]
   audiences: [gov, ngo, research]
   questions:
-    - Which districts face floods, drought or heat right now?
-    - Can I get an early warning for any country?
+    - Which of my schools, clinics or water points are exposed to floods, drought or heat?
+    - How did past floods, droughts or heat waves affect my area?
+    - Where can I find climate data for my research?

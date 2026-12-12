@@ -1490,22 +1490,30 @@
   source_public: false
   repo_updated: '2026-10-20'
 - repo_name: washways/GlobalClimateMonitor
-  app_name: Global Climate Monitor
+  app_name: Development Risk Atlas
   about: >-
-    For disaster-risk and WASH teams outside Malawi. The same daily early-warning
-    approach as Malawi Climate Monitoring, set up country by country.
+    For funders, programme managers and disaster-risk teams who look after many
+    sites at once, and for researchers. Upload a spreadsheet of locations (or try
+    the schools demo) and see which sites are exposed to floods, drought, heavy
+    rain, heat and strong wind, now or in past events, with maps, trends and
+    reports. Behind it sits a large store of daily climate analysis for 48
+    countries that researchers can explore and download. Results show potential
+    exposure, not confirmed damage. Uploaded lists are held only briefly and are
+    not saved.
   featured: true
   photo_scene: A district disaster officer and a farmer stand at the edge of a flooded maize field under a dramatic stormy sky in southern Africa, a river overflowing in the distance.
-  app_url: https://apps.washways.org/ClimateMonitor/
+  app_url: https://apps.washways.org/DevelopmentRiskAtlas/
   short_description: >-
-    Daily, district-level early warning of floods, drought, heat and other climate
-    hazards for any country, built on free satellite and weather data.
+    Is my portfolio at risk? Upload your sites, such as schools, clinics or water
+    points, and see which face floods, drought, heavy rain, heat or strong wind,
+    now or in past events. Also a large climate data store for research, across
+    48 countries.
   category: climate
   categories:
-    - climate
+    - portfolio analysis
+    - climate risk
     - early warning
-    - disaster risk
-  image: ''
+  image: https://washways.org/assets/images/tools/developmentriskatlas-preview.jpg
   image_size: 1200x630
   source_url: https://github.com/washways/GlobalClimateMonitor
   docs_url: ''
@@ -1519,15 +1527,18 @@
   listed_on_tools: false
   hide: false
   seo_description: >-
-    Daily, district-level early warning of floods, drought, heat and other climate
-    hazards for any country, built on free satellite and weather data.
+    Free portfolio climate-risk screening: upload your sites (schools, clinics,
+    water points) and see which are exposed to floods, drought, heavy rain, heat
+    and strong wind, now or in past events, across 48 countries, plus daily
+    climate data for research.
   keywords:
-    - climate
-    - early warning
+    - portfolio analysis
+    - climate risk
+    - past events
+    - research data
     - floods
     - drought
-    - satellite data
-    - any country
+    - early warning
   last_updated: '2026-11-13'
   source_public: false
   repo_updated: '2026-11-01'
