@@ -1305,7 +1305,7 @@
     - costing
     - Malawi
     - piped water
-  image: ''
+  image: https://washways.org/assets/images/tools/pipedwaterlifecyclecostsmalawi-preview.jpg
   image_size: 1200x630
   source_url: https://github.com/washways/PipedWaterLifecycleCostsMalawi
   docs_url: ''
@@ -1347,7 +1347,7 @@
     - costing
     - Malawi
     - tariffs
-  image: ''
+  image: https://washways.org/assets/images/tools/watertariffexplorer-preview.jpg
   image_size: 1200x630
   source_url: https://github.com/washways/WaterTariffExplorer
   docs_url: ''
@@ -1388,7 +1388,7 @@
     - Malawi
     - schools
     - health facilities
-  image: ''
+  image: https://washways.org/assets/images/tools/institutionalwashcosting-preview.jpg
   image_size: 1200x630
   source_url: https://github.com/washways/InstitutionalCostingTool
   docs_url: ''
